@@ -562,6 +562,12 @@ En tot allò que no estigui previst en els presents Estatuts s'aplicarà la vige
 
 ---
 
+## DISPOSICIÓ TRANSITÒRIA
+
+Els membres de la Junta Directiva elegits a l'Assemblea General de 16 de desembre de 2026 exerciran el càrrec fins al 31 de desembre de 2028. Els articles 11.3 i 12.1 s'aplicaran en tota la resta.
+
+---
+
 ## Firmes / Signatures
 
 *Signat pels socis fundadors (signatures originals en arxiu):*
