@@ -11,6 +11,12 @@ Public repository containing official legal and governance documents for **Asoci
 | ESTATUTOS NOBODIES | [ES](Estatutos/ESTATUTOS%20NOBODIES.md), [EN](Estatutos/ESTATUTOS%20NOBODIES-EN.md), [FR](Estatutos/ESTATUTOS%20NOBODIES-FR.md), [DE](Estatutos/ESTATUTOS%20NOBODIES-DE.md), [IT](Estatutos/ESTATUTOS%20NOBODIES-IT.md) |
 | ACTA FUNDACIONAL NOBODIES COLLECTIVE | [ES](Estatutos/ACTA%20FUNDACIONAL%20NOBODIES%20COLLECTIVE.md), [EN](Estatutos/ACTA%20FUNDACIONAL%20NOBODIES%20COLLECTIVE-EN.md), [FR](Estatutos/ACTA%20FUNDACIONAL%20NOBODIES%20COLLECTIVE-FR.md), [DE](Estatutos/ACTA%20FUNDACIONAL%20NOBODIES%20COLLECTIVE-DE.md), [IT](Estatutos/ACTA%20FUNDACIONAL%20NOBODIES%20COLLECTIVE-IT.md) |
 
+### Internal Regulations (Reglamento de Régimen Interno)
+
+| Document | Languages |
+|----------|-----------|
+| Election of the Board | [ES](InternalRegulations/Board%20Elections.md), [EN](InternalRegulations/Board%20Elections-EN.md) |
+
 ### Volunteer Agreement
 
 | Document | Languages |
