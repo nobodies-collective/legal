@@ -27,7 +27,7 @@ Public repository containing official legal and governance documents for **Asoci
 
 | Document | Languages |
 |----------|-----------|
-| Budget 2027 (proposal for the General Assembly of 16 December 2026) | [ES](Budgets/Budget%202027.md), [EN](Budgets/Budget%202027-EN.md) |
+| Budget 2027 (proposal for the General Assembly of 16 December 2026) | [ES](Budgets/Budget%202027.md), [EN](Budgets/Budget%202027-EN.md), [FR](Budgets/Budget%202027-FR.md), [DE](Budgets/Budget%202027-DE.md), [IT](Budgets/Budget%202027-IT.md), [CA](Budgets/Budget%202027-CA.md) |
 
 ## Update Process
 
