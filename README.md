@@ -23,6 +23,12 @@ Public repository containing official legal and governance documents for **Asoci
 |----------|-----------|
 | Privacy Policy | [ES](Privacy/Privacy.md), [EN](Privacy/Privacy-EN.md), [FR](Privacy/Privacy-FR.md), [DE](Privacy/Privacy-DE.md), [IT](Privacy/Privacy-IT.md), [CA](Privacy/Privacy-CA.md) |
 
+### Budgets
+
+| Document | Languages |
+|----------|-----------|
+| Budget 2027 (proposal for the General Assembly of 16 December 2026) | [ES](Budgets/Budget%202027.md), [EN](Budgets/Budget%202027-EN.md) |
+
 ## Update Process
 
 Documents in this repository are updated only after formal approval by the Board of Directors. The git history provides an audit trail of all changes to official documents.
