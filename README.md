@@ -15,7 +15,7 @@ Public repository containing official legal and governance documents for **Asoci
 
 | Document | Languages |
 |----------|-----------|
-| Election of the Board | [ES](InternalRegulations/Board%20Elections.md), [EN](InternalRegulations/Board%20Elections-EN.md) |
+| Election of the Board | [ES](InternalRegulations/Board%20Elections.md), [EN](InternalRegulations/Board%20Elections-EN.md), [FR](InternalRegulations/Board%20Elections-FR.md), [DE](InternalRegulations/Board%20Elections-DE.md), [IT](InternalRegulations/Board%20Elections-IT.md), [CA](InternalRegulations/Board%20Elections-CA.md) |
 
 ### Volunteer Agreement
 
