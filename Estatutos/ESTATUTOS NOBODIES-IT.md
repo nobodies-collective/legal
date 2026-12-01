@@ -564,7 +564,7 @@ Per tutto quanto non previsto nel presente Statuto si applicherà la vigente Leg
 
 ## DISPOSIZIONE TRANSITORIA
 
-I membri del Consiglio Direttivo eletti nell'Assemblea Generale del 16 dicembre 2026 resteranno in carica fino al 31 dicembre 2028. Gli articoli 11.3 e 12.1 si applicheranno per tutto il resto.
+I membri del Consiglio Direttivo eletti nell'Assemblea Generale del 16 dicembre 2026 resteranno in carica fino al 31 dicembre 2028. Durante tale mandato potranno candidarsi all'elezione a qualsiasi altra carica del Consiglio Direttivo. Gli articoli 11.3 e 12.1 si applicheranno per tutto il resto.
 
 ---
 

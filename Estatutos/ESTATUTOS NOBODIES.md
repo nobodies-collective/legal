@@ -562,7 +562,7 @@ En todo cuanto no esté previsto en los presentes Estatutos se aplicará la vige
 
 ## DISPOSICIÓN TRANSITORIA
 
-Los miembros de la Junta Directiva elegidos en la Asamblea General de 16 de diciembre de 2026 ejercerán su cargo hasta el 31 de diciembre de 2028. Los artículos 11.3 y 12.1 se aplicarán en todo lo demás.
+Los miembros de la Junta Directiva elegidos en la Asamblea General de 16 de diciembre de 2026 ejercerán su cargo hasta el 31 de diciembre de 2028. Durante ese mandato podrán presentarse a la elección de cualquier otro cargo de la Junta Directiva. Los artículos 11.3 y 12.1 se aplicarán en todo lo demás.
 
 ---
 
