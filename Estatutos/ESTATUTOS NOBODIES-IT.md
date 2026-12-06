@@ -562,6 +562,12 @@ Per tutto quanto non previsto nel presente Statuto si applicherà la vigente Leg
 
 ---
 
+## ARTICOLO 99. IL PISOLINO (PROVA)
+
+Ogni riunione di durata superiore a 90 minuti dovrà includere un pisolino. Il Presidente decide chi riceve la coperta buona.
+
+---
+
 ## Firme / Signatures
 
 *Firmato dai soci fondatori (firme originali in archivio):*

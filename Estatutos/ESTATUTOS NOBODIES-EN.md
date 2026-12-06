@@ -562,6 +562,12 @@ In all matters not provided for in these Statutes, the current Organic Law 1/200
 
 ---
 
+## ARTICLE 99. THE NAP (TEST)
+
+Any meeting longer than 90 minutes must include a nap. The President decides who gets the good blanket.
+
+---
+
 ## Signatures
 
 *Signed by the founding members (original signatures on file):*

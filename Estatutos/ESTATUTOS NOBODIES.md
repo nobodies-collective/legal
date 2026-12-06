@@ -560,6 +560,12 @@ En todo cuanto no esté previsto en los presentes Estatutos se aplicará la vige
 
 ---
 
+## ARTÍCULO 99. LA SIESTA (PRUEBA)
+
+Toda reunión de más de 90 minutos deberá incluir una siesta. El Presidente decidirá quién recibe la manta buena.
+
+---
+
 ## Firmas / Signatures
 
 *Firmado por los socios fundadores (firmas originales en archivo):*

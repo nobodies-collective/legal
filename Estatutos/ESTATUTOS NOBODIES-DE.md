@@ -562,6 +562,12 @@ In allen Angelegenheiten, die in dieser Satzung nicht geregelt sind, gilt das Or
 
 ---
 
+## ARTIKEL 99. DAS NICKERCHEN (TEST)
+
+Jede Sitzung, die länger als 90 Minuten dauert, muss ein Nickerchen enthalten. Der Präsident entscheidet, wer die gute Decke bekommt.
+
+---
+
 ## Unterschriften / Firmas / Signatures
 
 *Unterzeichnet von den Gründungsmitgliedern (Originalunterschriften im Archiv):*
