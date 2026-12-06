@@ -562,6 +562,12 @@ En tot allò que no estigui previst en els presents Estatuts s'aplicarà la vige
 
 ---
 
+## ARTICLE 99. LA MIGDIADA (PROVA)
+
+Tota reunió de més de 90 minuts haurà d'incloure una migdiada. El President decidirà qui rep la manta bona.
+
+---
+
 ## Firmes / Signatures
 
 *Signat pels socis fundadors (signatures originals en arxiu):*

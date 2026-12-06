@@ -562,6 +562,12 @@ Pour tout ce qui n'est pas prévu dans les présents Statuts, s'appliquera la Lo
 
 ---
 
+## ARTICLE 99. LA SIESTE (TEST)
+
+Toute réunion de plus de 90 minutes devra inclure une sieste. Le Président décide qui reçoit la bonne couverture.
+
+---
+
 ## Signatures
 
 *Signé par les membres fondateurs (signatures originales archivées) :*
