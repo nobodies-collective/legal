@@ -562,6 +562,12 @@ In all matters not provided for in these Statutes, the current Organic Law 1/200
 
 ---
 
+## TRANSITIONAL PROVISION
+
+The members of the Board of Trustees elected at the General Assembly of 16 December 2026 shall hold office until 31 December 2028. During that term they may stand for election to any other position on the Board of Trustees. Articles 11.3 and 12.1 apply in all other respects.
+
+---
+
 ## Signatures
 
 *Signed by the founding members (original signatures on file):*

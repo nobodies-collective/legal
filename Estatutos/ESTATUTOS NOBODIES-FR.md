@@ -562,6 +562,12 @@ Pour tout ce qui n'est pas prévu dans les présents Statuts, s'appliquera la Lo
 
 ---
 
+## DISPOSITION TRANSITOIRE
+
+Les membres du Conseil d'Administration élus lors de l'Assemblée Générale du 16 décembre 2026 exerceront leurs fonctions jusqu'au 31 décembre 2028. Pendant ce mandat, ils pourront se présenter à l'élection à tout autre poste du Conseil d'Administration. Les articles 11.3 et 12.1 s'appliqueront pour tout le reste.
+
+---
+
 ## Signatures
 
 *Signé par les membres fondateurs (signatures originales archivées) :*

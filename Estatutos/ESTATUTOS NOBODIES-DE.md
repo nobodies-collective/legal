@@ -562,6 +562,12 @@ In allen Angelegenheiten, die in dieser Satzung nicht geregelt sind, gilt das Or
 
 ---
 
+## ÜBERGANGSBESTIMMUNG
+
+Die in der Mitgliederversammlung vom 16. Dezember 2026 gewählten Vorstandsmitglieder üben ihr Amt bis zum 31. Dezember 2028 aus. Während dieser Amtszeit können sie für jedes andere Amt im Vorstand kandidieren. Im Übrigen gelten die Artikel 11.3 und 12.1.
+
+---
+
 ## Unterschriften / Firmas / Signatures
 
 *Unterzeichnet von den Gründungsmitgliedern (Originalunterschriften im Archiv):*
